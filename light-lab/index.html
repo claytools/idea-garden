@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pond Light Lab</title>
+  <meta name="description" content="A fourth-grade group investigation: send a light signal from a pond dock to an underwater sensor. Six driver turns on source, reflection, angle, refraction, absorption, and evidence.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <p class="brand">Pond Light Lab</p>
+    <p class="status" id="status" aria-live="polite">Getting ready</p>
+    <ol class="trail" id="trail" aria-label="The six investigations"></ol>
+    <button type="button" class="goal-btn" id="goalBtn">Our goal</button>
+  </header>
+
+  <main class="stage">
+    <section class="left" aria-label="Pond diagram">
+      <p class="mission"><span class="mission-k">Do this</span><span id="goal">Choose your group size to begin.</span></p>
+      <div class="diagram" id="diagram">
+        <svg id="scene" viewBox="0 0 1200 600" role="img" aria-labelledby="sceneTitle">
+          <title id="sceneTitle">Side view of a pond with a dock on the left, open water in the middle, and a steep bank on the right.</title>
+          <g id="layerBackdrop"></g>
+          <g id="layerUnder"></g>
+          <g id="layerBeams"></g>
+          <g id="layerProps"></g>
+          <g id="layerMarks"></g>
+        </svg>
+        <div class="overlay" id="overlay"></div>
+      </div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    </section>
+    <aside class="panel" id="panel" aria-label="Driver controls"></aside>
+  </main>
+
+  <div class="curtain" id="curtain" hidden></div>
+
+  <dialog class="word-dialog" id="wordDialog" aria-labelledby="wordTitle">
+    <p class="word-kicker" id="wordKicker">Science word</p>
+    <h2 id="wordTitle"></h2>
+    <p id="wordBody"></p>
+    <form method="dialog"><button class="btn" id="wordClose">Got it</button></form>
+  </dialog>
+
+  <noscript><p class="noscript">Pond Light Lab needs JavaScript turned on.</p></noscript>
+  <script src="optics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
